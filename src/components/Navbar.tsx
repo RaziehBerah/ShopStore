@@ -1,12 +1,17 @@
 import { HStack, Text } from "@chakra-ui/react";
 import { BiSolidHomeAlt2 } from "react-icons/bi";
 import { FiShoppingCart } from "react-icons/fi";
+import { Link } from "react-router-dom";
 import useLanguage from "../hooks/useLanguage";
+import useCartStore from "../store";
 import AuthState from "./AuthState";
 import LanguageSelector from "./LanguageSelector";
 
 const Navbar = () => {
   const { getLabel } = useLanguage();
+  const cartItems = useCartStore((s) => s.cartItems);
+
+  const itemCount = cartItems.reduce((acc, item) => acc + item.quantity, 0);
 
   return (
     <HStack
@@ -17,14 +22,18 @@ const Navbar = () => {
       bgColor={"gray.100"}
     >
       <HStack spacing={5}>
-        <BiSolidHomeAlt2 size={20} />
-
-        <Text>{getLabel("products")}</Text>
+        <Link to={"/"}>
+          <BiSolidHomeAlt2 size={20} />
+        </Link>
+        <Link to={"/products"}>
+          <Text>{getLabel("products")}</Text>
+        </Link>
 
         <Text>{getLabel("admin")}</Text>
       </HStack>
       <HStack>
         <Text fontWeight="bold" fontSize="sm" align="center" lineHeight="24px">
+          {itemCount}
           <FiShoppingCart size={24} />
         </Text>
 

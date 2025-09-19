@@ -13,6 +13,16 @@ const fa={
  logOut:"خروج",
  products: "محصولات",
  admin: "ادمین",
+ addtocart:"افزودن به سبد خرید",
+ productloading:"محصولات در حال بارگذاری هستند",
+ productfetchingerror:"محصولی یافت نشد!",
+ name:"نام محصول",
+ price:"قیمت",
+ totalprice:"قیمت کل :",
+ productdetailspageerror:"محصول مورد نظر یافت نشد."
+
+  
+ 
 
 }as  const
 

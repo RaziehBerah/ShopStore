@@ -9,8 +9,15 @@ I hope you enjoy exploring this project and that it gives you a sense of my abil
 Feel free to dive in and explore the site!`,
 logIn: "Log In",
  logOut:"Log Out",
-  products: "Products",
+ products: "Products",
  admin: "Admin",
+ addtocart:"Add To Cart",
+ productloading:"Products Are Loading...",
+ productfetchingerror:"No Product Was Found!",
+ name:"Name",
+ price:"Price",
+ totalprice:"Total Price:",
+ productdetailspageerror:"The given product was not found."
  
 
 }as  const
