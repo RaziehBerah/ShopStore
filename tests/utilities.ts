@@ -6,9 +6,11 @@ type AuthState={
     isLoading:boolean
 }
 
-export const mockedAuthState=(authState:AuthState)=>{
+export const mockedAuthState=(authState?: Partial<AuthState>)=>{
     vi.mocked(useAuth0).mockReturnValue({
-        ...authState,
+        user: authState?.user ?? undefined,
+        isAuthenticated: authState?.isAuthenticated ?? false,
+        isLoading: authState?.isLoading ?? false,
         getAccessTokenSilently: vi.fn(),
         getIdTokenClaims: vi.fn(),
         loginWithRedirect: vi.fn(),
