@@ -29,7 +29,9 @@ const Navbar = () => {
           <Text>{getLabel("products")}</Text>
         </Link>
 
-        <Text>{getLabel("admin")}</Text>
+        <Link to={"/admin"}>
+          <Text>{getLabel("admin")}</Text>
+        </Link>
       </HStack>
       <HStack>
         <Text fontWeight="bold" fontSize="sm" align="center" lineHeight="24px">

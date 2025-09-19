@@ -17,7 +17,23 @@ logIn: "Log In",
  name:"Name",
  price:"Price",
  totalprice:"Total Price:",
- productdetailspageerror:"The given product was not found."
+ productdetailspageerror:"The given product was not found.",
+ welcomeAdmin: "Welcome to the Admin Dashboard", 
+ adminAreaDescription: "Here you can manage your products: add new, edit existing, or delete items.",
+ zodnameerror:"Name Is Requied",
+ zodpriceerrorpositive:"Enter a Valid Price",
+ zodcategoryiderror:"Select a Category",
+ newproduct:"New Product",
+ edit:"Edit",
+ delete:"Delete" ,
+ deleteConfirm: "Are you sure you want to delete",
+ productUpdateSuccess: "Changes were saved successfully ✅",
+ productUpdateError: "Failed to save changes ❌",
+ category:"Category",
+ placeholderCategory: "Select Category",
+ submit:"Submit",
+ productNotFound:"product Not Found",
+ 
  
 
 }as  const

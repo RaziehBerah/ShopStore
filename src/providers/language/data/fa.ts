@@ -19,7 +19,26 @@ const fa={
  name:"نام محصول",
  price:"قیمت",
  totalprice:"قیمت کل :",
- productdetailspageerror:"محصول مورد نظر یافت نشد."
+ productdetailspageerror:"محصول مورد نظر یافت نشد.",
+ welcomeAdmin: "به داشبورد مدیریت خوش آمدید",
+ adminAreaDescription: "در اینجا می‌توانید محصولات خود را مدیریت کنید: محصول جدید اضافه کنید، محصولات موجود را ویرایش کنید یا موارد را حذف کنید.",
+ zodnameerror:"نام محصول الزامی است",
+ zodpriceerrorpositive:"لطفا یک قیمت معتبر وارد کنید",
+ zodcategoryiderror:"یک دسته بندی انتخاب کنید",
+ newproduct:"محصول جدید",
+ edit:"ویرایش",
+ delete:"حذف",
+ deleteConfirm: "آیا مطمئن هستید که می‌خواهید حذف کنید",
+ productUpdateSuccess: "تغییرات با موفقیت ذخیره شد ✅",
+ productUpdateError: "خطا در ذخیره تغییرات ❌",
+ category:"دسته بندی",
+ placeholderCategory: "    لطفا یک دسته بندی انتخاب کنید    ",
+ submit:"ارسال",
+ productNotFound:"محصول مورد نظر یافت نشد."
+
+ 
+
+   
 
   
  
