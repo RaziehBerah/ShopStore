@@ -10,10 +10,10 @@
     "server": "json-server --watch src/data/db.json --port 3001",
     "start": "concurrently \"npm run server\" \"npm run dev\"",
     "test": "vitest",
-    "test:ui":"vitest --ui"
+    "test:ui": "vitest --ui"
   },
   "dependencies": {
-    "@auth0/auth0-react": "^2.5.0",
+    "@auth0/auth0-react": "^2.4.0",
     "@chakra-ui/react": "^2.10.9",
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
@@ -41,6 +41,7 @@
     "@types/react": "^18.0.27",
     "@types/react-dom": "^18.0.10",
     "@vitejs/plugin-react": "^3.1.0",
+    "@vitest/ui": "^3.2.4",
     "concurrently": "^9.2.1",
     "eslint": "^9.35.0",
     "eslint-define-config": "^2.1.0",
