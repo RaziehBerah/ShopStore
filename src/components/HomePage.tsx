@@ -1,6 +1,15 @@
-import { Box, Heading,Text } from "@chakra-ui/react";
+import {
+  Box,
+  Button,
+  Heading,
+  Menu,
+  MenuButton,
+  MenuItem,
+  MenuList,
+  Text,
+} from "@chakra-ui/react";
+import { FaChevronDown } from "react-icons/fa";
 import useLanguage from "../hooks/useLanguage";
-
 
 const HomePage = () => {
   const { getLabel } = useLanguage();
