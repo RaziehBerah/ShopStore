@@ -1,4 +1,8 @@
 import { useAuth0, User } from "@auth0/auth0-react"
+import { server } from "./hooks/mockedData/server"
+import { delay, http, HttpResponse } from "msw";
+
+
 
 type AuthState={
     user:User | undefined,
@@ -21,3 +25,14 @@ export const mockedAuthState=(authState?: Partial<AuthState>)=>{
         error: undefined
     })
 }
+
+export const SimulateDelay=(endpoint:string)=>
+  server.use(http.get(endpoint,async()=>{
+  await delay()
+  return HttpResponse.json([])
+}))
+
+export const SimulateError=(endpoint:string)=>
+  server.use(http.get(endpoint,()=>{
+    return HttpResponse.error()
+  } ))
